@@ -5,13 +5,12 @@
       "label": "W.tv — Krabick",
       "icon": "movie",
       "data": {
+        "type": "pages",
         "pages": [
           {
             "items": [
               {
-                "type": "button",
                 "layout": "0,0,6,3",
-                "icon": "play",
                 "label": "Смотреть Krabick",
                 "action": "link:https://w.tv/krabick"
               }
