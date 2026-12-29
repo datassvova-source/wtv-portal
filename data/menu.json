@@ -6,15 +6,14 @@
       "icon": "movie",
       "data": {
         "type": "pages",
-        "pages": [
+        "template": {
+          "type": "default",
+          "layout": "0,0,2,4"
+        },
+        "items": [
           {
-            "items": [
-              {
-                "layout": "0,0,6,3",
-                "label": "Смотреть Krabick",
-                "action": "link:https://w.tv/krabick"
-              }
-            ]
+            "title": "Смотреть Krabick",
+            "action": "link:https://w.tv/krabick"
           }
         ]
       }
