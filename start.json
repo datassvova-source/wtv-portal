@@ -1,4 +1,5 @@
 {
-  "name": "Media Station",
-  "items": []
+  "name": "WTV Portal",
+  "version": "1.0.0",
+  "parameter": "menu:https://datassvova-source.github.io/wtv-portal/data/menu.json"
 }
